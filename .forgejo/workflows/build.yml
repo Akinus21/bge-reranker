@@ -23,6 +23,6 @@ jobs:
       
       - name: Build and push
         run: |
-          docker build -t forge.akinus21.com/akinus/librechat-codeapi-fixed:latest \
-            -f Dockerfile.codeapi .
-          docker push forge.akinus21.com/akinus/librechat-codeapi-fixed:latest
+          docker build -t forge.akinus21.com/akinus/bge-reranker:latest \
+            -f Dockerfile .
+          docker push forge.akinus21.com/akinus/bge-reranker:latest
